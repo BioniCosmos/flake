@@ -59,7 +59,7 @@
             ProtectKernelModules = true;
             ProtectKernelLogs = true;
             ProtectControlGroups = true;
-            RestrictAddressFamilies = "none";
+            RestrictAddressFamilies = "AF_UNIX AF_INET AF_INET6";
             RestrictNamespaces = true;
             PrivateBPF = true;
             LockPersonality = true;
