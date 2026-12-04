@@ -37,7 +37,7 @@
 
     config = mkMerge [
       { nixpkgs.overlays = [ self.overlays.${pname} ]; }
-      (let cfg = config.services.${pname}; in mkIf cfg.schedule != null {
+      (let cfg = config.services.${pname}; in mkIf (cfg.schedule != null) {
         systemd.services.${pname} = {
           serviceConfig = {
             Type = "oneshot";
