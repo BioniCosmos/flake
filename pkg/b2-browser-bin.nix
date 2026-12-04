@@ -52,7 +52,9 @@
             ProtectHome = true;
             PrivateDevices = true;
             PrivateIPC = true;
-            PrivatePIDs = true;
+            # `PrivatePIDs` will make the process unable to be stopped!
+            # Why there are so many issues with the option?
+            # PrivatePIDs = true;
             PrivateUsers = true;
             ProtectHostname = true;
             ProtectClock = true;
@@ -64,7 +66,7 @@
             RestrictNamespaces = true;
             # There seems to be a bug in systemd where `PrivateBPF` and
             # `PrivatePIDs` cannot be enabled simultaneously.
-            # PrivateBPF = true;
+            PrivateBPF = true;
             LockPersonality = true;
             MemoryDenyWriteExecute = true;
             RestrictRealtime = true;
