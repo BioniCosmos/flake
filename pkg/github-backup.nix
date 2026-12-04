@@ -11,15 +11,15 @@
   }) {
     x86_64-linux = {
       target = "linux-x86_64";
-      hash = "sha256-4pfTiRvje25yAufN3hUCFT+j/iobUnpxFUr51yND7uk=";
+      hash = "sha256-4HRmbKEi4cZ7/lfiaS7wjP1Xx2ZgOUnlk4WVZfZTnME=";
     };
     aarch64-linux = {
       target = "linux-aarch64";
-      hash = "sha256-Yuw4YJx6kI7jFKWpCej36RVM+bEAGvciP0nwINPb8OA=";
+      hash = "sha256-xynYBFRwSu/B4v58KBJSyzjvCs15y9VUCAZW/XiFz7I=";
     };
     aarch64-darwin = {
       target = "macos-aarch64";
-      hash = "sha256-P378pcUJYZcBr5qNCOe3fzouWoAVYo80uj2O5oAnIp8=";
+      hash = "sha256-wYkyvMkxjd6Y3qUBfX1DJehlArfGRq5DZoNshDCd3rE=";
     };
   };
 
