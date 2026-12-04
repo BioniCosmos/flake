@@ -70,6 +70,7 @@
             SystemCallArchitectures = "native";
           };
           environment = cfg.env;
+          path = [ pkgs.git ];
           startAt = cfg.schedule;
         };
       })
