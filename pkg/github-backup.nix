@@ -6,7 +6,7 @@
       url = "https://github.com/BioniCosmos/${pname}/releases/download/v${version}/${pname}-${target}";
     in pkgs.runCommand
       "${pname}-${version}"
-      { meta.mainProgram = pname }
+      { meta.mainProgram = pname; }
       "install -D ${pkgs.fetchurl { inherit url hash; }} $out/bin/${pname}";
   }) {
     x86_64-linux = {
