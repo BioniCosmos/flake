@@ -45,3 +45,12 @@ Nix package collection repository
   - x86_64-linux
   - aarch64-linux
   - aarch64-darwin
+
+### [GitHub Backup](https://github.com/BioniCosmos/github-backup)
+
+- name: `github-backup`
+- version: [0.1.0](https://github.com/BioniCosmos/github-backup/releases/tag/v0.1.0)
+- platforms:
+  - x86_64-linux
+  - aarch64-linux
+  - aarch64-darwin
